@@ -1,0 +1,11 @@
+[
+  {
+    "email": "teste@email.com",
+    "cpfCnpj": "12345678910",
+    "nomeRazao": "Cliente Teste",
+    "nascimento": "01/01/1992",
+    "sexo": "masculino",
+    "celular": "(18) 12345-1234",
+    "senha": "sua-senha123456789"
+  }
+]

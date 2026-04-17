@@ -1,0 +1,14 @@
+[
+  {
+    "tipo": "produto",
+    "itens": [
+      {
+        "idProduto": 17949,
+        "idAtributoSimples": 1101,
+        "idUnidadeVenda": 0,
+        "idArmazem": 0,
+        "quantidade": 43
+      }
+    ]
+  }
+]

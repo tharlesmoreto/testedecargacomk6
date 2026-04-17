@@ -1,0 +1,8 @@
+services:
+  k6:
+    build: .
+    volumes:
+      - ./src/tests:/app/tests
+    command: run /app/index.js --insecure-skip-tls-verify 
+
+    container_name: k6-test-runner

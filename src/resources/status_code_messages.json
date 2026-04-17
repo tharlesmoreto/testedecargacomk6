@@ -1,0 +1,312 @@
+[
+  {
+    "icon": "🔄",
+    "status": 100,
+    "message": "Continue - A requisição deve continuar"
+  },
+  {
+    "icon": "🔀",
+    "status": 101,
+    "message": "Switching Protocols - Protocolo alterado"
+  },
+  {
+    "icon": "⏳",
+    "status": 102,
+    "message": "Processing - Processamento em andamento"
+  },
+  {
+    "icon": "💡",
+    "status": 103,
+    "message": "Early Hints - Dicas antecipadas"
+  },
+  {
+    "icon": "✅",
+    "status": 200,
+    "message": "OK - Requisição bem-sucedida"
+  },
+  {
+    "icon": "🆕",
+    "status": 201,
+    "message": "Created - Recurso criado com sucesso"
+  },
+  {
+    "icon": "🤝",
+    "status": 202,
+    "message": "Accepted - Requisição aceita para processamento"
+  },
+  {
+    "icon": "📘",
+    "status": 203,
+    "message": "Non-Authoritative Information - Informações não autoritativas"
+  },
+  {
+    "icon": "📭",
+    "status": 204,
+    "message": "No Content - Requisição bem-sucedida, mas sem conteúdo para retornar"
+  },
+  {
+    "icon": "🔄",
+    "status": 205,
+    "message": "Reset Content - Conteúdo redefinido"
+  },
+  {
+    "icon": "📑",
+    "status": 206,
+    "message": "Partial Content - Conteúdo parcial retornado"
+  },
+  {
+    "icon": "📊",
+    "status": 207,
+    "message": "Multi-Status - Múltiplos status retornados"
+  },
+  {
+    "icon": "📋",
+    "status": 208,
+    "message": "Already Reported - Já reportado"
+  },
+  {
+    "icon": "✅",
+    "status": 226,
+    "message": "IM Used - IM utilizado"
+  },
+  {
+    "icon": "🔀",
+    "status": 300,
+    "message": "Multiple Choices - Múltiplas escolhas"
+  },
+  {
+    "icon": "🚚",
+    "status": 301,
+    "message": "Moved Permanently - Recurso movido permanentemente"
+  },
+  {
+    "icon": "🔍",
+    "status": 302,
+    "message": "Found - Recurso encontrado em outro local"
+  },
+  {
+    "icon": "👀",
+    "status": 303,
+    "message": "See Other - Veja outro recurso"
+  },
+  {
+    "icon": "✳️",
+    "status": 304,
+    "message": "Not Modified - Recurso não modificado"
+  },
+  {
+    "icon": "🛡️",
+    "status": 305,
+    "message": "Use Proxy - Use um proxy para acessar"
+  },
+  {
+    "icon": "🔁",
+    "status": 307,
+    "message": "Temporary Redirect - Redirecionamento temporário"
+  },
+  {
+    "icon": "🔂",
+    "status": 308,
+    "message": "Permanent Redirect - Redirecionamento permanente"
+  },
+  {
+    "icon": "❌",
+    "status": 400,
+    "message": "Bad Request - Requisição inválida"
+  },
+  {
+    "icon": "🔒",
+    "status": 401,
+    "message": "Unauthorized - Acesso não autorizado"
+  },
+  {
+    "icon": "💰",
+    "status": 402,
+    "message": "Payment Required - Pagamento necessário"
+  },
+  {
+    "icon": "⛔",
+    "status": 403,
+    "message": "Forbidden - Acesso proibido"
+  },
+  {
+    "icon": "🔎",
+    "status": 404,
+    "message": "Not Found - Recurso não encontrado"
+  },
+  {
+    "icon": "🚫",
+    "status": 405,
+    "message": "Method Not Allowed - Método não permitido"
+  },
+  {
+    "icon": "🙅",
+    "status": 406,
+    "message": "Not Acceptable - Recurso não aceitável"
+  },
+  {
+    "icon": "🛡️",
+    "status": 407,
+    "message": "Proxy Authentication Required - Autenticação de proxy necessária"
+  },
+  {
+    "icon": "⏰",
+    "status": 408,
+    "message": "Request Timeout - Tempo de requisição esgotado"
+  },
+  {
+    "icon": "⚔️",
+    "status": 409,
+    "message": "Conflict - Conflito na requisição"
+  },
+  {
+    "icon": "🏴",
+    "status": 410,
+    "message": "Gone - Recurso removido permanentemente"
+  },
+  {
+    "icon": "📏",
+    "status": 411,
+    "message": "Length Required - Comprimento necessário"
+  },
+  {
+    "icon": "⚠️",
+    "status": 412,
+    "message": "Precondition Failed - Pré-condição falhou"
+  },
+  {
+    "icon": "📦",
+    "status": 413,
+    "message": "Payload Too Large - Corpo da requisição muito grande"
+  },
+  {
+    "icon": "🔗",
+    "status": 414,
+    "message": "URI Too Long - URI muito longo"
+  },
+  {
+    "icon": "📸",
+    "status": 415,
+    "message": "Unsupported Media Type - Tipo de mídia não suportado"
+  },
+  {
+    "icon": "🔢",
+    "status": 416,
+    "message": "Range Not Satisfiable - Intervalo não satisfatório"
+  },
+  {
+    "icon": "🤷",
+    "status": 417,
+    "message": "Expectation Failed - Expectativa falhou"
+  },
+  {
+    "icon": "☕",
+    "status": 418,
+    "message": "I'm a Teapot - Eu sou um bule de chá (RFC 2324)"
+  },
+  {
+    "icon": "🎯",
+    "status": 421,
+    "message": "Misdirected Request - Requisição mal direcionada"
+  },
+  {
+    "icon": "📋",
+    "status": 422,
+    "message": "Unprocessable Entity - Entidade não processável"
+  },
+  {
+    "icon": "🔒",
+    "status": 423,
+    "message": "Locked - Recurso bloqueado"
+  },
+  {
+    "icon": "❌",
+    "status": 424,
+    "message": "Failed Dependency - Dependência falhou"
+  },
+  {
+    "icon": "⏳",
+    "status": 425,
+    "message": "Too Early - Muito cedo para processar"
+  },
+  {
+    "icon": "⬆️",
+    "status": 426,
+    "message": "Upgrade Required - Atualização requerida"
+  },
+  {
+    "icon": "⚠️",
+    "status": 428,
+    "message": "Precondition Required - Pré-condição requerida"
+  },
+  {
+    "icon": "📛",
+    "status": 429,
+    "message": "Too Many Requests - Muitas requisições"
+  },
+  {
+    "icon": "📤",
+    "status": 431,
+    "message": "Request Header Fields Too Large - Campos de cabeçalho muito grandes"
+  },
+  {
+    "icon": "🚫📜",
+    "status": 451,
+    "message": "Unavailable For Legal Reasons - Indisponível por motivos legais"
+  },
+  {
+    "icon": "💥",
+    "status": 500,
+    "message": "Internal Server Error - Erro interno do servidor"
+  },
+  {
+    "icon": "🚧",
+    "status": 501,
+    "message": "Not Implemented - Não implementado"
+  },
+  {
+    "icon": "🌉",
+    "status": 502,
+    "message": "Bad Gateway - Gateway com falha"
+  },
+  {
+    "icon": "🚧",
+    "status": 503,
+    "message": "Service Unavailable - Serviço indisponível"
+  },
+  {
+    "icon": "⏳",
+    "status": 504,
+    "message": "Gateway Timeout - Tempo de gateway esgotado"
+  },
+  {
+    "icon": "📶",
+    "status": 505,
+    "message": "HTTP Version Not Supported - Versão HTTP não suportada"
+  },
+  {
+    "icon": "🔀",
+    "status": 506,
+    "message": "Variant Also Negotiates - Variante também negocia"
+  },
+  {
+    "icon": "📦",
+    "status": 507,
+    "message": "Insufficient Storage - Armazenamento insuficiente"
+  },
+  {
+    "icon": "🔄",
+    "status": 508,
+    "message": "Loop Detected - Loop detectado"
+  },
+  {
+    "icon": "➕",
+    "status": 510,
+    "message": "Not Extended - Não estendido"
+  },
+  {
+    "icon": "🔑",
+    "status": 511,
+    "message": "Network Authentication Required - Autenticação de rede necessária"
+  }
+]
